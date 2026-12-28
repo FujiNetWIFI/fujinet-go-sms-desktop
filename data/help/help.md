@@ -406,12 +406,14 @@ On Windows this window is called **Settings** (in the Machine menu).
 - **FM sound**: the Japanese Master System always has the YM2413 built in.
 - **YM2413 instrument ROM**: whether it is imported.
 
+<!-- context: prefs/Display -->
 ## Display settings
 
 - **Aspect**: *Television (wide pixels)* or *Square pixels* (setting `aspect`).
 - **Smooth scaling**: blend the pixels when the picture is stretched (setting
   `smooth`).
 
+<!-- context: prefs/Audio -->
 ## Audio settings
 
 - **Enable audio**: open the system audio device (setting `enable_audio`).
@@ -434,6 +436,7 @@ On Windows this window is called **Settings** (in the Machine menu).
   buttons are changed (see
   [Changing the controls](#changing-the-controls)).
 
+<!-- context: prefs/FujiNet -->
 ## FujiNet settings
 
 - **Enable FujiNet**: run the built-in FujiNet (setting `enable_fujinet`).
